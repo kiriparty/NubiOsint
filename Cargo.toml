@@ -1,0 +1,45 @@
+[workspace]
+resolver = "2"
+members = [
+    "apps/cli",
+    "crates/core",
+    "crates/model",
+    "crates/storage",
+    "crates/correlation",
+    "crates/evidence",
+    "crates/reporting",
+    "crates/collectors/dns",
+    "crates/collectors/rdap",
+    "crates/collectors/certificates",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+repository = "https://github.com/nathan/nubiosint"
+
+[workspace.dependencies]
+tokio = { version = "1", features = ["full"] }
+reqwest = { version = "0.12", features = ["json"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "1"
+anyhow = "1"
+tracing = "0.1"
+tracing-subscriber = "0.3"
+uuid = { version = "1", features = ["v4", "serde"] }
+chrono = { version = "0.4", features = ["serde"] }
+clap = { version = "4", features = ["derive"] }
+rusqlite = { version = "0.31", features = ["bundled"] }
+
+# workspace-internal crates
+nubiosint-model = { path = "crates/model" }
+nubiosint-core = { path = "crates/core" }
+nubiosint-storage = { path = "crates/storage" }
+nubiosint-correlation = { path = "crates/correlation" }
+nubiosint-evidence = { path = "crates/evidence" }
+nubiosint-reporting = { path = "crates/reporting" }
+nubiosint-collector-dns = { path = "crates/collectors/dns" }
+nubiosint-collector-rdap = { path = "crates/collectors/rdap" }
+nubiosint-collector-certificates = { path = "crates/collectors/certificates" }

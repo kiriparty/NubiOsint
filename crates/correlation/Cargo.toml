@@ -1,0 +1,10 @@
+[package]
+name = "nubiosint-correlation"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+nubiosint-model.workspace = true
+nubiosint-storage.workspace = true
+tracing.workspace = true

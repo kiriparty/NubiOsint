@@ -1,0 +1,7 @@
+/target
+Cargo.lock
+investigations/*.db
+*.db
+.DS_Store
+node_modules/
+frontend/dist

@@ -1,0 +1,20 @@
+[package]
+name = "nubiosint-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+nubiosint-model.workspace = true
+nubiosint-storage.workspace = true
+nubiosint-correlation.workspace = true
+nubiosint-evidence.workspace = true
+nubiosint-reporting.workspace = true
+nubiosint-collector-dns.workspace = true
+nubiosint-collector-rdap.workspace = true
+nubiosint-collector-certificates.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+anyhow.workspace = true
+uuid.workspace = true
+chrono.workspace = true
